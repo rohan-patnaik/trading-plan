@@ -896,7 +896,32 @@
     }
    },
    "benchmarks": {}
+  },
+  {
+   "date": "2026-12-08",
+   "instrument": "NIFTY",
+   "strategies": {
+    "orb": {
+     "net": 0.0,
+     "grade": "average",
+     "trades": 0,
+     "cum": -22018.68
+    },
+    "ema": {
+     "net": 0.0,
+     "grade": "average",
+     "trades": 0,
+     "cum": -13200.58
+    },
+    "pm": {
+     "net": -1633.97,
+     "grade": "bad",
+     "trades": 3,
+     "cum": 291.33
+    }
+   },
+   "benchmarks": {}
   }
  ],
- "updated": "2026-12-08T06:02+05:30"
+ "updated": "2026-12-09T03:55+05:30"
 }
