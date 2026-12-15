@@ -823,6 +823,31 @@
    "benchmarks": {}
   },
   {
+   "date": "2026-12-02",
+   "instrument": "SENSEX",
+   "strategies": {
+    "orb": {
+     "net": 0.0,
+     "grade": "average",
+     "trades": 0,
+     "cum": -22018.68
+    },
+    "ema": {
+     "net": -1592.15,
+     "grade": "bad",
+     "trades": 1,
+     "cum": -9040.68
+    },
+    "pm": {
+     "net": -3044.58,
+     "grade": "very bad",
+     "trades": 2,
+     "cum": -1533.37
+    }
+   },
+   "benchmarks": {}
+  },
+  {
    "date": "2026-12-03",
    "instrument": "SENSEX",
    "strategies": {
@@ -836,13 +861,13 @@
      "net": 0.0,
      "grade": "average",
      "trades": 0,
-     "cum": -7448.53
+     "cum": -9040.68
     },
     "pm": {
      "net": 711.44,
      "grade": "average",
      "trades": 1,
-     "cum": 2222.65
+     "cum": -821.93
     }
    },
    "benchmarks": {}
@@ -861,13 +886,13 @@
      "net": -2558.2,
      "grade": "bad",
      "trades": 3,
-     "cum": -10006.73
+     "cum": -11598.88
     },
     "pm": {
      "net": -973.02,
      "grade": "average",
      "trades": 2,
-     "cum": 1249.63
+     "cum": -1794.95
     }
    },
    "benchmarks": {}
@@ -886,13 +911,13 @@
      "net": -3193.85,
      "grade": "very bad",
      "trades": 2,
-     "cum": -13200.58
+     "cum": -14792.73
     },
     "pm": {
      "net": 675.67,
      "grade": "average",
      "trades": 1,
-     "cum": 1925.3
+     "cum": -1119.28
     }
    },
    "benchmarks": {}
@@ -911,13 +936,13 @@
      "net": 0.0,
      "grade": "average",
      "trades": 0,
-     "cum": -13200.58
+     "cum": -14792.73
     },
     "pm": {
      "net": -1633.97,
      "grade": "bad",
      "trades": 3,
-     "cum": 291.33
+     "cum": -2753.25
     }
    },
    "benchmarks": {}
@@ -936,13 +961,13 @@
      "net": 691.07,
      "grade": "average",
      "trades": 3,
-     "cum": -12509.51
+     "cum": -14101.66
     },
     "pm": {
      "net": 1353.27,
      "grade": "good",
      "trades": 2,
-     "cum": 1644.6
+     "cum": -1399.98
     }
    },
    "benchmarks": {}
@@ -961,13 +986,13 @@
      "net": -1018.03,
      "grade": "bad",
      "trades": 1,
-     "cum": -13527.54
+     "cum": -15119.69
     },
     "pm": {
      "net": 1907.48,
      "grade": "good",
      "trades": 2,
-     "cum": 3552.08
+     "cum": 507.5
     }
    },
    "benchmarks": {}
@@ -986,13 +1011,13 @@
      "net": 1857.99,
      "grade": "good",
      "trades": 1,
-     "cum": -11669.55
+     "cum": -13261.7
     },
     "pm": {
      "net": 723.75,
      "grade": "average",
      "trades": 2,
-     "cum": 4275.83
+     "cum": 1231.25
     }
    },
    "benchmarks": {}
@@ -1011,17 +1036,42 @@
      "net": -376.99,
      "grade": "average",
      "trades": 1,
-     "cum": -12046.54
+     "cum": -13638.69
     },
     "pm": {
      "net": -1330.87,
      "grade": "bad",
      "trades": 1,
-     "cum": 2944.96
+     "cum": -99.62
+    }
+   },
+   "benchmarks": {}
+  },
+  {
+   "date": "2026-12-15",
+   "instrument": "NIFTY",
+   "strategies": {
+    "orb": {
+     "net": 0.0,
+     "grade": "average",
+     "trades": 0,
+     "cum": -22018.68
+    },
+    "ema": {
+     "net": 1436.65,
+     "grade": "good",
+     "trades": 1,
+     "cum": -12202.04
+    },
+    "pm": {
+     "net": -1313.81,
+     "grade": "bad",
+     "trades": 1,
+     "cum": -1413.43
     }
    },
    "benchmarks": {}
   }
  ],
- "updated": "2026-12-15T14:10+05:30"
+ "updated": "2026-12-15T18:21+05:30"
 }
