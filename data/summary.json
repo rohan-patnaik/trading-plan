@@ -1296,7 +1296,32 @@
     }
    },
    "benchmarks": {}
+  },
+  {
+   "date": "2026-12-30",
+   "instrument": "SENSEX",
+   "strategies": {
+    "orb": {
+     "net": 0.0,
+     "grade": "average",
+     "trades": 0,
+     "cum": -22018.68
+    },
+    "ema": {
+     "net": 0.0,
+     "grade": "average",
+     "trades": 0,
+     "cum": -13200.75
+    },
+    "pm": {
+     "net": 1483.72,
+     "grade": "good",
+     "trades": 1,
+     "cum": -16336.77
+    }
+   },
+   "benchmarks": {}
   }
  ],
- "updated": "2026-12-30T00:20+05:30"
+ "updated": "2026-12-30T23:58+05:30"
 }
